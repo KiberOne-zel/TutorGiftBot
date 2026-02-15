@@ -1,9 +1,9 @@
 let name = document.querySelector("#name");
-
+SDDFSDFS
 let surname = document.querySelector("#surname");
 
 let fname = document.querySelector("#fname");
-
+SDFDFS
 let phone = document.querySelector("#phone");
 let phoneLabel = document.querySelector('label[for="phone"]');
 
@@ -32,3 +32,4 @@ phone.addEventListener("input", function(event) {
   }
 }
 );
+ADD
